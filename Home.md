@@ -6,25 +6,25 @@ root@zakan:~/zftpsrv # python zftpsrv.py
 
 Usage: zftpsrv.py [ --ip IP ] [ --port PORT ] [ --user USER ] [ --pwd PASSWORD] [--homedir HOMEDIR ] [ --wlist x.x.x.x,y.y.y.y,z.z.z.z ]
 
-         Example: zftpsrv.py --ip 192.168.1.2 --port 21 --user test --pwd pass123 --homedir /tmp/ftpsrv --wlist 192.168.1.3,192.168.1.4
+Example: zftpsrv.py --ip 192.168.1.2 --port 21 --user test --pwd pass123 --homedir /tmp/ftpsrv --wlist 192.168.1.3,192.168.1.4
 
 
 Options:
-  --version             show program's version number and exit
+                    --version             show program's version number and exit
 
-  -h, --help            show this help message and exit
+                    -h, --help            show this help message and exit
 
-  --ip=IP               IP Address, to listen on.
+                    --ip=IP               IP Address, to listen on.
 
-  --port=PORT           The port to listen on.
+                    --port=PORT           The port to listen on.
 
-  --user=USER           The user account to use for the authentification.
+                    --user=USER           The user account to use for the authentification.
 
-  --pwd=PWD             The password for the authentification.
+                    --pwd=PWD             The password for the authentification.
 
-  --homedir=HOMEDIR     The Absolute path of Home Directory (ex, /tmp/).
+                    --homedir=HOMEDIR     The Absolute path of Home Directory (ex, /tmp/).
 
-  --wlist=WHITELIST_IP  The source IPs, which are authorized to access this
-                        server.
+                    --wlist=WHITELIST_IP  The source IPs, which are authorized to access this 
+                                           server.
 
 
