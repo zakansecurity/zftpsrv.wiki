@@ -2,9 +2,10 @@
 
 root@zakan:~/zftpsrv # python zftpsrv.py 
 
-[*] Starting ZFTP Server.
+
 
 Usage: zftpsrv.py [ --ip IP ] [ --port PORT ] [ --user USER ] [ --pwd PASSWORD] [--homedir HOMEDIR ] [ --wlist x.x.x.x,y.y.y.y,z.z.z.z ]
+
          Example: zftpsrv.py --ip 192.168.1.2 --port 21 --user test --pwd pass123 --homedir /tmp/ftpsrv --wlist 192.168.1.3,192.168.1.4
 
 
